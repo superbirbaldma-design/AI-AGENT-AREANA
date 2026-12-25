@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Arena",
+  "description": "An iOS-first AI agent arena where two rival sides battle using custom powers you assign, complete with a live combat dashboard and battle analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
